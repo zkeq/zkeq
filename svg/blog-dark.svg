@@ -47,7 +47,7 @@
       <text class="mono" x="168" y="328" fill="#8b949e" font-size="8">3 min</text>
       <text class="head" x="28" y="352" fill="#e6edf3" font-size="15" font-weight="700">Hexo 博客搭建：一份写给新手的完全指南</text>
       <text class="sans" x="28" y="374" fill="#8b949e" font-size="11">这是一份写给新手的 Hexo 博客搭建完全指南，从本地环境配置到云端自动化部署，带你走过从零到一的全…</text>
-      <text class="mono" x="28" y="394" fill="#8b949e" font-size="8">#技术教程</text><text class="mono" x="106" y="394" fill="#8b949e" font-size="8">#Vercel</text><text class="mono" x="184" y="394" fill="#8b949e" font-size="8">#Hexo</text>
+      <text class="mono" x="28" y="394" fill="#8b949e" font-size="8">#技术教程</text><text class="mono" x="106" y="394" fill="#8b949e" font-size="8">#Hexo</text><text class="mono" x="184" y="394" fill="#8b949e" font-size="8">#博客</text>
     
     
     <line x1="16" y1="416" x2="726" y2="416" stroke="#30363d"/>
