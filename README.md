@@ -31,6 +31,7 @@
 
 | 项目 | 可以用来做什么 | 许可 |
 | --- | --- | --- |
+| [Pilothouse](https://github.com/zkeq/Pilothouse) | 自托管的 AI 运维看板。按项目查看服务架构、流量和告警，出问题时让 AI 查日志、定位故障。[在线体验](https://server.dev-tool.cool/?demo=1) | [AGPL-3.0-only](https://github.com/zkeq/Pilothouse/blob/main/LICENSE) |
 | [灵感厨房 · Vibe Cook](https://github.com/zkeq/vibe-cook) | 按菜谱分步跟做，用语音换步骤、计时和换算份量。[在线体验](https://cook.corerevive.cn/) | [BUSL 1.1](https://github.com/zkeq/vibe-cook/blob/main/LICENSE) |
 | [Vibe Cook 后端](https://github.com/zkeq/vibe-cook-backend) | 将 HowToCook 的 Markdown 菜谱转成结构化 JSON，通过 FastAPI 提供搜索和分步菜谱。 | [BUSL 1.1](https://github.com/zkeq/vibe-cook-backend/blob/main/LICENSE) |
 | [PanelShow · 作品集](https://github.com/zkeq/Project-PanelShow) | 自托管作品集，用项目页和开发时间线记录做过什么。 | MIT |
